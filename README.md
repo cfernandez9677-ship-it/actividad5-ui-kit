@@ -28,3 +28,8 @@ HTML5 y CSS3 puro. No requiere bibliotecas externas.
 
 ## Control de versiones
 La actividad solicita trabajar en `feature/ui-kit`, registrar commits descriptivos, publicar el proyecto en GitHub y fusionar la rama hacia `develop`. Ejecutar estos pasos únicamente después de crear el repositorio remoto.
+## Versión de desarrollo
+
+Se implementaron componentes reutilizables para el sistema de rescate animal, incluyendo botones, formularios, tarjetas y etiquetas de prioridad.
+
+Los estilos utilizan variables CSS, pseudoclases y diseño adaptable.
