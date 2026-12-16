@@ -1,0 +1,227 @@
+/* =========================================================
+   DESIGN SYSTEM - RESCATE ANIMAL
+   Variables, componentes reutilizables y diseño adaptable.
+   ========================================================= */
+
+/* 1. Variables globales de color y tipografía */
+:root {
+  --color-primary: #1769aa;
+  --color-primary-dark: #0f4f83;
+  --color-secondary: #e8f1f8;
+  --color-success: #18794e;
+  --color-error: #b42318;
+  --color-warning: #a15c00;
+  --color-text: #243447;
+  --color-muted: #637487;
+  --color-surface: #ffffff;
+  --color-background: #f4f7fb;
+  --color-border: #d5dee8;
+  --font-base: Arial, Helvetica, sans-serif;
+  --radius: 14px;
+  --shadow: 0 8px 24px rgba(28, 54, 82, 0.09);
+}
+
+/* 2. Modelo de cajas y estilos base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font-base);
+  color: var(--color-text);
+  background: var(--color-background);
+  line-height: 1.6;
+}
+
+button, input, select { font: inherit; }
+
+.container {
+  width: min(1100px, 92%);
+  margin-inline: auto;
+}
+
+/* 3. Encabezado */
+.site-header {
+  background: var(--color-primary);
+  color: #fff;
+  padding: 16px 0;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.brand {
+  color: #fff;
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.header-tag { font-size: .9rem; opacity: .9; }
+
+/* 4. Introducción */
+.intro { padding: 52px 0 28px; }
+.eyebrow {
+  color: var(--color-primary);
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+h1 {
+  max-width: 760px;
+  margin: 8px 0;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.12;
+}
+.intro > p:last-child {
+  max-width: 720px;
+  color: var(--color-muted);
+}
+
+/* 5. Secciones */
+.section {
+  margin: 24px 0;
+  padding: 28px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.section h2 { margin: 0 0 4px; font-size: 1.45rem; }
+.section-description { margin-top: 0; color: var(--color-muted); }
+.component-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+/* 6. Botones y pseudoclases */
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 18px;
+  border: 2px solid transparent;
+  border-radius: 9px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color .2s ease, transform .2s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn:focus-visible {
+  outline: 3px solid #f2b84b;
+  outline-offset: 3px;
+}
+.btn-primary { background: var(--color-primary); color: #fff; }
+.btn-primary:hover { background: var(--color-primary-dark); }
+.btn-secondary {
+  background: var(--color-secondary);
+  border-color: #c5d9e9;
+  color: var(--color-primary-dark);
+}
+.btn-secondary:hover { background: #d8e8f4; }
+.btn-danger { background: var(--color-error); color: #fff; }
+.btn-danger:hover { background: #8f1c14; }
+.btn-small { min-height: 38px; padding: 7px 13px; font-size: .9rem; }
+
+/* 7. Formularios */
+.form-demo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: end;
+}
+.form-group { display: grid; gap: 7px; }
+.form-group label { font-weight: 700; }
+.form-group input,
+.form-group select {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  color: var(--color-text);
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+.form-group input:focus,
+.form-group select:focus {
+  border-color: var(--color-primary);
+  outline: 3px solid rgba(23, 105, 170, .16);
+}
+
+/* 8. Tarjetas */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.animal-card {
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.animal-emoji {
+  display: grid;
+  min-height: 130px;
+  place-items: center;
+  background: var(--color-secondary);
+  font-size: 4rem;
+}
+.animal-card-content { padding: 18px; }
+.card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.card-heading h3 { margin: 0; }
+.animal-meta { color: var(--color-muted); font-size: .9rem; }
+
+/* 9. Badges / alertas */
+.badge {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: .78rem;
+  font-weight: 700;
+}
+.badge-high { color: #8f1c14; background: #fde8e7; }
+.badge-medium { color: #875000; background: #fff1cc; }
+.badge-low, .badge-success { color: #126341; background: #dff5e9; }
+.badge-warning { color: #875000; background: #fff1cc; }
+
+/* 10. Pie de página */
+.site-footer {
+  padding: 24px 0 38px;
+  color: var(--color-muted);
+  text-align: center;
+  font-size: .9rem;
+}
+
+/* 11. Adaptación a tabletas y teléfonos */
+@media (max-width: 760px) {
+  .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .form-demo { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .header-content { align-items: flex-start; flex-direction: column; }
+  .intro { padding-top: 34px; }
+  .section { padding: 20px; }
+  .card-grid { grid-template-columns: 1fr; }
+  .component-row .btn { width: 100%; }
+}

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="UI Kit para un sistema de rescate y adopción animal.">
+  <title>UI Kit | Rescate Animal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="#" aria-label="Rescate Animal, inicio">🐾 Rescate Animal</a>
+      <span class="header-tag">Biblioteca de componentes UI</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">DESIGN SYSTEM · UNIDAD 3</p>
+      <h1>Componentes para cuidar y encontrar hogares</h1>
+      <p>Una colección reutilizable de elementos visuales para el sistema de gestión de rescates y adopciones animales.</p>
+    </section>
+
+    <section class="section" aria-labelledby="buttons-title">
+      <h2 id="buttons-title">1. Botones</h2>
+      <p class="section-description">Acciones principales, secundarias y acciones de riesgo.</p>
+      <div class="component-row">
+        <button class="btn btn-primary" type="button">Registrar rescate</button>
+        <button class="btn btn-secondary" type="button">Ver información</button>
+        <button class="btn btn-danger" type="button">Eliminar registro</button>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="forms-title">
+      <h2 id="forms-title">2. Formularios</h2>
+      <p class="section-description">Campos con etiquetas visibles y estados de enfoque accesibles.</p>
+      <form class="form-demo">
+        <div class="form-group">
+          <label for="animal-name">Nombre del animal</label>
+          <input id="animal-name" name="animal-name" type="text" placeholder="Ej. Luna">
+        </div>
+        <div class="form-group">
+          <label for="animal-status">Estado del caso</label>
+          <select id="animal-status" name="animal-status">
+            <option value="">Seleccione una opción</option>
+            <option>En recuperación</option>
+            <option>Disponible para adopción</option>
+            <option>Adoptado</option>
+          </select>
+        </div>
+        <button class="btn btn-primary" type="button">Guardar ejemplo</button>
+      </form>
+    </section>
+
+    <section class="section" aria-labelledby="cards-title">
+      <h2 id="cards-title">3. Tarjetas de animales</h2>
+      <p class="section-description">Tarjetas reutilizables para presentar información de cada animal.</p>
+      <div class="card-grid">
+        <article class="animal-card">
+          <div class="animal-emoji" aria-hidden="true">🐶</div>
+          <div class="animal-card-content">
+            <div class="card-heading">
+              <h3>Max</h3>
+              <span class="badge badge-high">Urgencia alta</span>
+            </div>
+            <p class="animal-meta">Perro · 2 años</p>
+            <p>Necesita valoración veterinaria y un hogar temporal.</p>
+            <button class="btn btn-primary btn-small" type="button">Ver caso</button>
+          </div>
+        </article>
+        <article class="animal-card">
+          <div class="animal-emoji" aria-hidden="true">🐱</div>
+          <div class="animal-card-content">
+            <div class="card-heading">
+              <h3>Mía</h3>
+              <span class="badge badge-medium">Urgencia media</span>
+            </div>
+            <p class="animal-meta">Gata · 8 meses</p>
+            <p>Se encuentra estable y está en proceso de recuperación.</p>
+            <button class="btn btn-primary btn-small" type="button">Ver caso</button>
+          </div>
+        </article>
+        <article class="animal-card">
+          <div class="animal-emoji" aria-hidden="true">🐰</div>
+          <div class="animal-card-content">
+            <div class="card-heading">
+              <h3>Nube</h3>
+              <span class="badge badge-low">Urgencia baja</span>
+            </div>
+            <p class="animal-meta">Conejo · 1 año</p>
+            <p>Está listo para iniciar el proceso de adopción.</p>
+            <button class="btn btn-primary btn-small" type="button">Ver caso</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="badges-title">
+      <h2 id="badges-title">4. Alertas y estados</h2>
+      <p class="section-description">Etiquetas para identificar rápidamente la prioridad de cada caso.</p>
+      <div class="component-row">
+        <span class="badge badge-high">Alta</span>
+        <span class="badge badge-medium">Media</span>
+        <span class="badge badge-low">Baja</span>
+        <span class="badge badge-success">Adoptado</span>
+        <span class="badge badge-warning">Pendiente</span>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>UI Kit académico · Sistema de rescate y adopciones animales</p>
+    </footer>
+  </main>
+</body>
+</html>
